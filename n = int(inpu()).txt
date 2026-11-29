@@ -1,0 +1,9 @@
+n = int(input())
+N = set(map(int,input().split()))
+m = int(input())
+M = set(map(int,input().split()))
+
+SD = (M-N)|(N-M)
+L = len(SD)
+print(*sorted(SD))
+print("Symmetric Difference Count:",L)
